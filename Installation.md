@@ -4,4 +4,4 @@
 * install virtualenv `pip install --user virtualenv`
 * create virtualenv `virtualenv venv`
 * activate virtualenv `. venv/bin/activate`
-* install packages `pip install ``cat requirements/base.txt`` `
+* install packages `pip install \`cat requirements/base.txt\` `
