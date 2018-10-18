@@ -10,7 +10,13 @@ Pre-requirements
 * activate virtualenv `. venv/bin/activate`
 * install packages ``pip install `cat requirements/base.txt` ``
 
+* copy settings `cp wegeheld/settings.py.sample wegeheld/settings.py`
+* edit `wegeheld/settings.py` and update section `DATABASES`
 * in `wegeheld/settings.py`, Sektion `DATABASES`, Datenbankeinstellungen eintragen
+
+
 * python manage.py makemigrations
 * python manage.py migrate
-* 
+
+You are done!
+* python manage.py runserver
