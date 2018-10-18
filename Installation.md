@@ -18,5 +18,12 @@ Pre-requirements
 * python manage.py makemigrations
 * python manage.py migrate
 
+You may want to create a first user for your dango site
+
+* python manage.py createsuperuser
+
 You are done!
+
 * python manage.py runserver
+
+* Navigate your browser to `http://yourserver:8000/admin`
